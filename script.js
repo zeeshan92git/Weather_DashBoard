@@ -4,7 +4,7 @@ lottie.loadAnimation({
   renderer: 'svg',
   loop: true,
   autoplay: true,
-  path: './animations/Weather-storm.json',
+  path: './Weather-storm.json',
 });
 
 const apiKey = 'dade5a65179da62ba13f64b8c5ec4ff4';
@@ -69,4 +69,5 @@ clearBtn.addEventListener('click', () => {
   clearBtn.classList.remove('block');
   clearBtn.classList.add('hidden');
   errorMessageEl.textContent = '';
+
 });
