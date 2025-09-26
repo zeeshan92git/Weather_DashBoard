@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lottie player -->
+    <script src="https://unpkg.com/lottie-web@5.10.2/build/player/lottie.min.js"></script>
+
+</head>
+
+<body>
+
+    <section>
+        <!-- Weather animation -->
+        <div id="lottie-animation"></div>
+
+        <!-- Weather main info -->
+        <h1 id="city-name">Weather Dashboard</h1>
+        <p id="weather-description">Enter city name to check weather info below 👇</p>
+
+        <!-- Temperature -->
+        <p id="temperature">--°C</p>
+
+        <!-- Search bar -->
+        <div class="search">
+            <input type="text" id="search-input" placeholder="Enter city name" />
+            <button id="search-btn">Check</button>
+            <button id="clear-btn" class="hidden">Clear</button>
+        </div>
+
+        <!-- Error message -->
+        <p id="error-message" class="hidden" style="color: red; font-weight: bold;"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
